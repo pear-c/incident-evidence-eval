@@ -2,6 +2,8 @@
 
 A small Python evaluation harness for a concrete incident-analysis question: can Grok distinguish a likely cause from a recovery action and express uncertainty when it has only part of the timeline?
 
+I work on incident analysis automation that is currently used in workplace operations. This personal project demonstrates the evaluation approach with independently written code and synthetic incidents.
+
 The harness runs locally with synthetic data. A live Grok evaluation is planned, and the included example response is handwritten.
 
 ## Try the PoC
